@@ -1,29 +1,7 @@
-Microsoft Windows [version 10.0.26200.9711]
-(c) Microsoft Corporation. Tous droits réservés.
-
-E:\Reste\PROJET_PERSO\01_APPLICATIONS_DESKTOP\MusicTinder>Lancer_Projet.bat
-========================================================
-  MusicTinder
-========================================================
-
-[*] Environnement virtuel [venv] detecte.
-[*] Lancement automatique direct en cours...
-
-Appuyez sur [O] pour les Options (lancement dans 2s)... D
-[*] Demarrage de core_engine.py...
-. était inattendu.
-
-========================================================
---- POINTS COMPRIS ET ACTIONS A MENER ---
-========================================================
-[ ] Correction Erreur CMD '. était inattendu.' : Suppression de la parenthèse fermante non échappée dans le bloc de code d'erreur batch qui fermait prématurément le bloc d'instruction et laissait un point isolé.
-[ ] Ciblage de l'Exécutable Réel (TrieMusique.py) : Remplacement de l'appel à 'core_engine.py' (simple module) par le véritable point d'entrée de l'application graphique Tinder ('TrieMusique.py').
-[ ] Lancement Silencieux sans Console : Lancement via 'pythonw.exe' et fermeture immédiate de la fenêtre CMD pour une exécution propre.
-
-========================================================
---- REPONSES AUX QUESTIONS POSEES ---
-========================================================
-* D'où venait l'erreur '. était inattendu.' au lancement ?
-  -> Dans le fichier 'Lancer_Projet.bat', la ligne 'echo [!] Le programme s'est arrete avec une erreur (Code: %errorlevel%).' se trouvait à l'intérieur d'un bloc 'if errorlevel 1 (...)'. En ligne de commande Windows, la parenthèse fermante après '%errorlevel%' fermait accidentellement le bloc d'instruction 'if', laissant le point '.' final en dehors. CMD interprétait ce point orphelin comme une instruction invalide, déclenchant l'erreur syntaxique '. était inattendu.'.
-* Pourquoi l'interface graphique ne se lançait-elle pas ?
-  -> Le script batch pointait par erreur vers 'core_engine.py', qui ne contient que la logique de scoring sans interface utilisateur. Le fichier d'amorçage a été corrigé pour démarrer l'application principale complète 'TrieMusique.py'.
+Bien centrer l'interface
+Dans un petit logo parametre
+Proposer d'exporter la sauvegarde actuel
+Proposer aussi d'importer
+De reinitialiser la progression
+Se souvenir du dernier trie en cours et le relancer direct
+Bien gerer les conflict si un fichier selectionner comme a supprimer ou a garder n'est plus la 
