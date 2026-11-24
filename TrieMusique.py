@@ -80,7 +80,7 @@ class MusicTinderApp:
         self.lbl_header_title = tk.Label(
             self.top_bar,
             text="🎧 Music Tinder v3",
-            font=("Helvetica", 12, "bold"),
+            font=("Segoe UI", 12, "bold"),
             bg="#243342",
             fg="#ecf0f1",
         )
@@ -89,7 +89,7 @@ class MusicTinderApp:
         self.lbl_folder_badge = tk.Label(
             self.top_bar,
             text="Aucun dossier actif",
-            font=("Helvetica", 9),
+            font=("Segoe UI", 9),
             bg="#2c3e50",
             fg="#95a5a6",
             padx=10,
@@ -267,7 +267,7 @@ class MusicTinderApp:
         tk.Label(
             wrapper,
             text="⚙ Paramètres de Session",
-            font=("Helvetica", 15, "bold"),
+            font=("Segoe UI", 15, "bold"),
             bg="#243342",
             fg="white",
         ).pack(pady=(0, 8))
@@ -285,7 +285,7 @@ class MusicTinderApp:
         self._modal_summary_lbl = tk.Label(
             wrapper,
             text=summary,
-            font=("Helvetica", 10),
+            font=("Segoe UI", 10),
             bg="#2c3e50",
             fg="#bdc3c7",
             padx=12,
@@ -296,7 +296,7 @@ class MusicTinderApp:
         self._modal_summary_lbl.pack(fill="x", pady=(0, 16))
 
         btn_opts = dict(
-            font=("Helvetica", 11, "bold"),
+            font=("Segoe UI", 11, "bold"),
             fg="white",
             bd=0,
             padx=14,
@@ -344,7 +344,7 @@ class MusicTinderApp:
         tk.Button(
             wrapper,
             text="Fermer",
-            font=("Helvetica", 10),
+            font=("Segoe UI", 10),
             bg="#7f8c8d",
             fg="white",
             bd=0,
@@ -774,8 +774,8 @@ class HomeScreen(tk.Frame):
 
         tk.Label(
             center_box,
-            text="🎧 Welcome to 🎧\nMusic Tinder v3",
-            font=("Helvetica", 24, "bold"),
+            text="MusicTinder",
+            font=("Segoe UI", 24, "bold"),
             bg="#2c3e50",
             fg="white",
             justify="center",
@@ -783,10 +783,10 @@ class HomeScreen(tk.Frame):
 
         tk.Button(
             center_box,
-            text="📁 Choisir un dossier musical",
-            font=("Helvetica", 14, "bold"),
-            bg="#3498db",
-            activebackground="#2980b9",
+            text="Choisir un dossier musical",
+            font=("Segoe UI", 14, "bold"),
+            bg="#20659b",
+            activebackground="#194e78",
             fg="white",
             activeforeground="white",
             bd=0,
@@ -798,16 +798,16 @@ class HomeScreen(tk.Frame):
 
         tk.Label(
             center_box,
-            text="Raccourcis : ← (Jeter) | → (Garder) | ↑ (Annuler)",
-            font=("Helvetica", 11),
+            text="← À écarter     → Garder     ↑ Annuler",
+            font=("Segoe UI", 11),
             bg="#2c3e50",
             fg="#bdc3c7",
         ).pack(pady=(22, 6))
 
         tk.Label(
             center_box,
-            text="Paramètres, import/export JSON et réinitialisation via ⚙ en haut à droite",
-            font=("Helvetica", 9),
+            text="Import et export disponibles dans les réglages.",
+            font=("Segoe UI", 9),
             bg="#2c3e50",
             fg="#95a5a6",
         ).pack()
@@ -828,7 +828,7 @@ class TinderScreen(tk.Frame):
         self.lbl_song_title = tk.Label(
             center_box,
             text="Titre de la musique",
-            font=("Helvetica", 15, "bold"),
+            font=("Segoe UI", 15, "bold"),
             bg="#2c3e50",
             fg="white",
             wraplength=580,
@@ -839,7 +839,7 @@ class TinderScreen(tk.Frame):
         self.lbl_progress_num = tk.Label(
             center_box,
             text="Track: 0 / 0",
-            font=("Helvetica", 10),
+            font=("Segoe UI", 10),
             bg="#2c3e50",
             fg="#bdc3c7",
         )
@@ -870,7 +870,7 @@ class TinderScreen(tk.Frame):
         tk.Button(
             btn_frame,
             text="❌ Jeter (←)",
-            font=("Helvetica", 12, "bold"),
+            font=("Segoe UI", 12, "bold"),
             bg="#e74c3c",
             activebackground="#c0392b",
             fg="white",
@@ -886,7 +886,7 @@ class TinderScreen(tk.Frame):
         tk.Button(
             btn_frame,
             text="↩️ Retour (↑)",
-            font=("Helvetica", 11, "bold"),
+            font=("Segoe UI", 11, "bold"),
             bg="#7f8c8d",
             activebackground="#95a5a6",
             fg="white",
@@ -902,7 +902,7 @@ class TinderScreen(tk.Frame):
         tk.Button(
             btn_frame,
             text="💚 Garder (→)",
-            font=("Helvetica", 12, "bold"),
+            font=("Segoe UI", 12, "bold"),
             bg="#2ecc71",
             activebackground="#27ae60",
             fg="white",
@@ -918,7 +918,7 @@ class TinderScreen(tk.Frame):
         self.lbl_counts = tk.Label(
             center_box,
             text="💚 0 gardée(s)   •   ❌ 0 à jeter",
-            font=("Helvetica", 10),
+            font=("Segoe UI", 10),
             bg="#2c3e50",
             fg="#95a5a6",
         )
@@ -927,7 +927,7 @@ class TinderScreen(tk.Frame):
         self.lbl_notice = tk.Label(
             center_box,
             text="",
-            font=("Helvetica", 9, "italic"),
+            font=("Segoe UI", 9, "italic"),
             bg="#2c3e50",
             fg="#f39c12",
             wraplength=560,
@@ -976,7 +976,7 @@ class EndScreen(tk.Frame):
         tk.Label(
             self,
             text="🎉 Session terminée !",
-            font=("Helvetica", 18, "bold"),
+            font=("Segoe UI", 18, "bold"),
             bg="#2c3e50",
             fg="white",
         ).grid(row=0, column=0, pady=(16, 8))
@@ -990,7 +990,7 @@ class EndScreen(tk.Frame):
         col_keep = tk.Frame(lists_frame, bg="#2c3e50")
         col_keep.grid(row=0, column=0, sticky="nsew", padx=10)
         self.lbl_keep_header = tk.Label(
-            col_keep, text="💚 Gardées (0)", font=("Helvetica", 12, "bold"), bg="#2c3e50", fg="#2ecc71"
+            col_keep, text="💚 Gardées (0)", font=("Segoe UI", 12, "bold"), bg="#2c3e50", fg="#2ecc71"
         )
         self.lbl_keep_header.pack(pady=(0, 6))
         self.listbox_keep = tk.Listbox(
@@ -1001,7 +1001,7 @@ class EndScreen(tk.Frame):
         col_del = tk.Frame(lists_frame, bg="#2c3e50")
         col_del.grid(row=0, column=1, sticky="nsew", padx=10)
         self.lbl_del_header = tk.Label(
-            col_del, text="❌ À supprimer (0)", font=("Helvetica", 12, "bold"), bg="#2c3e50", fg="#e74c3c"
+            col_del, text="❌ À supprimer (0)", font=("Segoe UI", 12, "bold"), bg="#2c3e50", fg="#e74c3c"
         )
         self.lbl_del_header.pack(pady=(0, 6))
         self.listbox_delete = tk.Listbox(
@@ -1015,7 +1015,7 @@ class EndScreen(tk.Frame):
         tk.Button(
             footer_actions,
             text="📦 Déplacer vers corbeille",
-            font=("Helvetica", 10, "bold"),
+            font=("Segoe UI", 10, "bold"),
             bg="#e67e22",
             activebackground="#d35400",
             fg="white",
@@ -1029,7 +1029,7 @@ class EndScreen(tk.Frame):
         tk.Button(
             footer_actions,
             text="🗑️ Supprimer définitivement",
-            font=("Helvetica", 10, "bold"),
+            font=("Segoe UI", 10, "bold"),
             bg="#c0392b",
             activebackground="#a93226",
             fg="white",
@@ -1043,7 +1043,7 @@ class EndScreen(tk.Frame):
         tk.Button(
             footer_actions,
             text="🏠 Accueil",
-            font=("Helvetica", 10, "bold"),
+            font=("Segoe UI", 10, "bold"),
             bg="#3498db",
             activebackground="#2980b9",
             fg="white",
